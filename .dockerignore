@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+storage/*.sqlite
+storage/*.sqlite-*
+storage/*.db
+*.zip
